@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+requests
+python-whois
+beautifulsoup4
+scikit-learn
+pandas
+numpy
+dnspython
+aiohttp

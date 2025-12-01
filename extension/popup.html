@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Phishing Detector</title>
+  <style>
+    body { width: 300px; padding: 10px; font-family: sans-serif; }
+    .status { margin-top: 10px; padding: 10px; border-radius: 5px; display: none; }
+    .safe { background-color: #d1fae5; color: #065f46; }
+    .unsafe { background-color: #fee2e2; color: #991b1b; }
+    button { width: 100%; padding: 8px; background-color: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background-color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <h3>Phishing Detector</h3>
+  <p id="currentUrl">Loading...</p>
+  <button id="scanBtn">Scan Current Page</button>
+  <div id="result" class="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
